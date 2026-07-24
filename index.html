@@ -8,45 +8,48 @@
 </head>
 
 <body>
+  <div class="login">
+
+<h2>My WhatsApp</h2>
+
+<input type="text" id="user" placeholder="Username">
+
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+</div>
+
+<div class="app" style="display:none">
 
 <div class="sidebar">
 <h2>Chats</h2>
 
-<div class="contact">Rahul</div>
-<div class="contact">Amit</div>
 <div class="contact">Customer 1</div>
+<div class="contact">Customer 2</div>
 
 </div>
 
 <div class="chat">
 
 <div class="header">
-My WhatsApp
+Dashboard
 </div>
 
 <div class="messages">
-
-<div class="me">
-Hello 👋
-</div>
-
-<div class="you">
-Hi
-</div>
 
 </div>
 
 <div class="send">
 
-<input placeholder="Type message">
+<input id="msg" placeholder="Type message">
 
-<button>Send</button>
+<button onclick="send()">Send</button>
+
+</div>
 
 </div>
 
 </div>
-
-<script src="script.js"></script>
-
 </body>
 </html>
