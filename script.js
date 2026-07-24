@@ -1,24 +1,38 @@
-const input = document.querySelector("input");
-const button = document.querySelector("button");
-const messages = document.querySelector(".messages");
+function login(){
 
-button.onclick = function () {
-    const text = input.value.trim();
+let u=document.getElementById("user").value;
+let p=document.getElementById("pass").value;
 
-    if (text === "") return;
+if(u=="admin" && p=="1234"){
 
-    const msg = document.createElement("div");
-    msg.className = "me";
-    msg.textContent = text;
+document.querySelector(".login").style.display="none";
 
-    messages.appendChild(msg);
+document.querySelector(".app").style.display="flex";
 
-    input.value = "";
-    messages.scrollTop = messages.scrollHeight;
-};
+}else{
 
-input.addEventListener("keypress", function(e){
-    if(e.key==="Enter"){
-        button.click();
-    }
-});
+alert("Wrong Username or Password");
+
+}
+
+}
+
+function send(){
+
+let input=document.getElementById("msg");
+
+let text=input.value;
+
+if(text=="") return;
+
+let div=document.createElement("div");
+
+div.className="me";
+
+div.innerHTML=text;
+
+document.querySelector(".messages").appendChild(div);
+
+input.value="";
+
+}
